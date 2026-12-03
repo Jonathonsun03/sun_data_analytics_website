@@ -1,6 +1,8 @@
 ---
 title: "Creator Performance Report Sample"
 description: "An example automated report for creator analytics, showing how video performance, content-type comparisons, audience-facing outcomes, charts, tables, and interpretation notes can be organized into a readable report structure."
+aliases:
+  - "00_creator-performance-report-sample copy.html"
 categories:
   - "Creator Performance Report"
 format:
@@ -8,7 +10,7 @@ format:
     body-class: report-sample-page
 ---
 
-This sample shows the structure of a creator performance report while keeping the visitor inside the Sun Data Analytics website.
+This sample shows how a recurring creator analytics report compares video and stream performance, audience behavior, and revenue across a reporting window. It uses demonstration data and shows how to interpret changes without treating them as evidence of causation.
 
 [Open the full report in this tab](../../report_sample/Bundle_A_northstar_story_lab_demo.html)
 
@@ -23,4 +25,4 @@ This sample shows the structure of a creator performance report while keeping th
 </div>
 ```
 
-[Back to Automated Reporting Systems](../../services/automated-reporting.html)
+[How to use the report](../../insights/03_using_creator_performance_report.qmd) · [Back to Automated Reporting Systems](../../services/automated-reporting.qmd)
