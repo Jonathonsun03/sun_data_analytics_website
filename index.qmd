@@ -1,18 +1,12 @@
 ---
-title: "Sun Data Analytics"
-description: "Analytics consulting, automated reporting systems, reproducible data workflows, and mixed-methods research support from Sun Data Analytics, LLC."
+pagetitle: "Creator Analytics & Automated Reporting"
+description: "Creator analytics and automated reporting for creators and small teams, plus reproducible data workflows and mixed-methods research support."
 format:
   html:
     include-in-header: site-parts/organization-schema.html
 ---
 
 ```{=html}
-<style>
-#title-block-header {
-  display: none;
-}
-</style>
-
 <div class="home-title-lockup">
   <img src="assets/logos/sda-logo-full.svg" alt="Sun Data Analytics mark">
   <h1>Sun Data Analytics</h1>
@@ -26,7 +20,7 @@ Sun Data Analytics, LLC is an independent analytics studio and public portfolio 
 
 ```{=html}
 <section class="front-page-work" aria-label="Featured work">
-  <a class="lead-work-card content-card" href="pages/portfolio.html">
+  <a class="lead-work-card content-card" href="pages/portfolio/automated_reporting/00_creator-performance-report-sample.html">
     <div class="lead-work-visual" aria-hidden="true">
       <!-- Replace this branded placeholder with a report/dashboard image when one is available. -->
       <img src="assets/logos/sda-mark.svg" alt="">
@@ -45,15 +39,15 @@ Sun Data Analytics, LLC is an independent analytics studio and public portfolio 
       <p class="content-summary">Repeatable workflows for collecting, cleaning, and organizing exports, APIs, transcripts, and public data.</p>
     </a>
 
-    <a class="content-card compact-work-card" href="pages/portfolio.html">
-      <p class="content-eyebrow"><span class="content-type">Research System</span></p>
-      <h3>Qualitative Coding Pipeline</h3>
-      <p class="content-summary">Tools for turning transcripts, open-ended responses, and messy text into structured findings.</p>
+    <a class="content-card compact-work-card" href="pages/insights/02_leveraging_LLMs_for_Qual.html">
+      <p class="content-eyebrow"><span class="content-type">Research Method</span></p>
+      <h3>Using LLMs for Qualitative Analysis</h3>
+      <p class="content-summary">How to use transcripts and qualitative coding to understand what performance metrics leave out.</p>
     </a>
 
-    <a class="content-card compact-work-card" href="pages/insights.html">
+    <a class="content-card compact-work-card" href="pages/insights/03_using_creator_performance_report.html">
       <p class="content-eyebrow"><span class="content-type">Methods Note</span></p>
-      <h3>How to Read Creator Analytics</h3>
+      <h3>How to Use the Creator Performance Report</h3>
       <p class="content-summary">Plain-language notes on metrics, charts, assumptions, and interpretation.</p>
     </a>
   </div>
@@ -65,19 +59,19 @@ Sun Data Analytics, LLC is an independent analytics studio and public portfolio 
 
 ```{=html}
 <section class="latest-strip" aria-label="Latest from the studio">
-  <a class="content-card latest-card" href="pages/insights.html">
+  <a class="content-card latest-card" href="pages/insights/04_Terms_to_Remember.html">
     <p class="content-eyebrow"><span class="content-type">Insight</span></p>
-    <h3>What descriptive statistics can and cannot tell you</h3>
+    <h3>Creator Reporting Terms and Definitions</h3>
   </a>
 
-  <a class="content-card latest-card" href="pages/insights.html">
-    <p class="content-eyebrow"><span class="content-type">Report Design</span></p>
-    <h3>Making creator reports easier to interpret</h3>
+  <a class="content-card latest-card" href="pages/insights/06_classification_definitions.html">
+    <p class="content-eyebrow"><span class="content-type">Creator Analytics</span></p>
+    <h3>How Stream Title Classification Works</h3>
   </a>
 
-  <a class="content-card latest-card" href="pages/insights.html">
+  <a class="content-card latest-card" href="pages/portfolio/data-collection.html">
     <p class="content-eyebrow"><span class="content-type">Data Collection</span></p>
-    <h3>Why repeatable workflows matter more than one-off dashboards</h3>
+    <h3>Building Repeatable Data Collection Workflows</h3>
   </a>
 
   <a class="content-card latest-card" href="pages/portfolio.html">
