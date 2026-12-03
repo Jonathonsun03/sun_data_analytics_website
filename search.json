@@ -147,11 +147,11 @@
     "text": "This sample shows the structure of a creator performance report while keeping the visitor inside the Sun Data Analytics website.\nOpen the full report in this tab\n\n  \n  \n\nBack to Portfolio"
   },
   {
-    "objectID": "pages/portfolio/automated_reporting/00_creator-performance-report-sample copy.html",
-    "href": "pages/portfolio/automated_reporting/00_creator-performance-report-sample copy.html",
+    "objectID": "pages/portfolio/automated_reporting/00_creator-performance-report-sample.html",
+    "href": "pages/portfolio/automated_reporting/00_creator-performance-report-sample.html",
     "title": "Creator Performance Report Sample",
     "section": "",
-    "text": "This sample shows the structure of a creator performance report while keeping the visitor inside the Sun Data Analytics website.\nOpen the full report in this tab\n\n  \n  \n\nBack to Automated Reporting Systems"
+    "text": "This sample shows how a recurring creator analytics report compares video and stream performance, audience behavior, and revenue across a reporting window. It uses demonstration data and shows how to interpret changes without treating them as evidence of causation.\nOpen the full report in this tab\n\n  \n  \n\nHow to use the report · Back to Automated Reporting Systems"
   },
   {
     "objectID": "pages/services/unified-methods.html",
@@ -333,14 +333,14 @@
     "href": "index.html#featured-work",
     "title": "Sun Data Analytics",
     "section": "Featured Work",
-    "text": "Featured Work\n\n  \n    \n      \n      \n    \n    \n      Featured Report\n      Creator Performance Report\n      A recurring analytics report that turns platform data into a clearer picture of audience behavior, content performance, revenue patterns, and publishing strategy.\n    \n  \n\n  \n    \n      Data Workflow\n      Automated Data Collection\n      Repeatable workflows for collecting, cleaning, and organizing exports, APIs, transcripts, and public data.\n    \n\n    \n      Research System\n      Qualitative Coding Pipeline\n      Tools for turning transcripts, open-ended responses, and messy text into structured findings.\n    \n\n    \n      Methods Note\n      How to Read Creator Analytics\n      Plain-language notes on metrics, charts, assumptions, and interpretation."
+    "text": "Featured Work\n\n  \n    \n      \n      \n    \n    \n      Featured Report\n      Creator Performance Report\n      A recurring analytics report that turns platform data into a clearer picture of audience behavior, content performance, revenue patterns, and publishing strategy.\n    \n  \n\n  \n    \n      Data Workflow\n      Automated Data Collection\n      Repeatable workflows for collecting, cleaning, and organizing exports, APIs, transcripts, and public data.\n    \n\n    \n      Research Method\n      Using LLMs for Qualitative Analysis\n      How to use transcripts and qualitative coding to understand what performance metrics leave out.\n    \n\n    \n      Methods Note\n      How to Use the Creator Performance Report\n      Plain-language notes on metrics, charts, assumptions, and interpretation."
   },
   {
     "objectID": "index.html#latest-from-the-studio",
     "href": "index.html#latest-from-the-studio",
     "title": "Sun Data Analytics",
     "section": "Latest From the Studio",
-    "text": "Latest From the Studio\n\n  \n    Insight\n    What descriptive statistics can and cannot tell you\n  \n\n  \n    Report Design\n    Making creator reports easier to interpret\n  \n\n  \n    Data Collection\n    Why repeatable workflows matter more than one-off dashboards\n  \n\n  \n    Portfolio\n    Selected projects across dashboards, reports, and research systems"
+    "text": "Latest From the Studio\n\n  \n    Insight\n    Creator Reporting Terms and Definitions\n  \n\n  \n    Creator Analytics\n    How Stream Title Classification Works\n  \n\n  \n    Data Collection\n    Building Repeatable Data Collection Workflows\n  \n\n  \n    Portfolio\n    Selected projects across dashboards, reports, and research systems"
   },
   {
     "objectID": "index.html#about-the-work",
